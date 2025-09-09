@@ -1,0 +1,111 @@
+product_id,product_name,category,subcategory,unit_price,unit_cost
+1,Phones Model 01,Technology,Phones,34817.86,23895.06
+2,Phones Model 02,Technology,Phones,37045.58,28314.89
+3,Phones Model 03,Technology,Phones,21019.23,12989.88
+4,Phones Model 04,Technology,Phones,24598.67,18499.43
+5,Phones Model 05,Technology,Phones,36874.95,29999.37
+6,Phones Model 06,Technology,Phones,19983.53,14248.06
+7,Phones Model 07,Technology,Phones,45750.06,29835.23
+8,Phones Model 08,Technology,Phones,29306.83,21500.38
+9,Phones Model 09,Technology,Phones,38209.08,29497.66
+10,Phones Model 10,Technology,Phones,54018.49,33631.99
+11,Laptops Model 01,Technology,Laptops,111639.63,82292.39
+12,Laptops Model 02,Technology,Laptops,89110.6,60083.8
+13,Laptops Model 03,Technology,Laptops,77029.23,50321.29
+14,Laptops Model 04,Technology,Laptops,41682.28,33755.14
+15,Laptops Model 05,Technology,Laptops,92054.42,57924.8
+16,Laptops Model 06,Technology,Laptops,45065.92,31760.64
+17,Laptops Model 07,Technology,Laptops,105299.58,75637.79
+18,Laptops Model 08,Technology,Laptops,82362.26,59390.82
+19,Laptops Model 09,Technology,Laptops,111964.38,86784.2
+20,Laptops Model 10,Technology,Laptops,55958.16,35877.8
+21,Accessories Model 01,Technology,Accessories,2518.53,1973.64
+22,Accessories Model 02,Technology,Accessories,893.32,607.61
+23,Accessories Model 03,Technology,Accessories,2874.78,2082.5
+24,Accessories Model 04,Technology,Accessories,1398.22,1001.74
+25,Accessories Model 05,Technology,Accessories,1875.51,1594.16
+26,Accessories Model 06,Technology,Accessories,2801.0,1807.01
+27,Accessories Model 07,Technology,Accessories,1633.39,1244.04
+28,Accessories Model 08,Technology,Accessories,376.07,229.95
+29,Accessories Model 09,Technology,Accessories,3025.2,2570.65
+30,Accessories Model 10,Technology,Accessories,3291.82,2052.43
+31,Printers Model 01,Technology,Printers,14683.43,11589.53
+32,Printers Model 02,Technology,Printers,7889.79,5154.72
+33,Printers Model 03,Technology,Printers,13311.83,8409.42
+34,Printers Model 04,Technology,Printers,6889.31,5268.64
+35,Printers Model 05,Technology,Printers,11826.23,9397.49
+36,Printers Model 06,Technology,Printers,16082.51,13317.65
+37,Printers Model 07,Technology,Printers,10683.02,7323.09
+38,Printers Model 08,Technology,Printers,10031.44,6151.08
+39,Printers Model 09,Technology,Printers,10782.96,7427.24
+40,Printers Model 10,Technology,Printers,14874.61,10165.76
+41,Chairs Model 01,Furniture,Chairs,11835.01,9683.89
+42,Chairs Model 02,Furniture,Chairs,5120.51,3332.85
+43,Chairs Model 03,Furniture,Chairs,6668.03,4197.41
+44,Chairs Model 04,Furniture,Chairs,3519.24,2739.01
+45,Chairs Model 05,Furniture,Chairs,2839.49,2394.22
+46,Chairs Model 06,Furniture,Chairs,2419.55,2054.5
+47,Chairs Model 07,Furniture,Chairs,5688.22,4201.17
+48,Chairs Model 08,Furniture,Chairs,5763.31,4285.08
+49,Chairs Model 09,Furniture,Chairs,5684.06,3564.62
+50,Chairs Model 10,Furniture,Chairs,1987.17,1600.65
+51,Tables Model 01,Furniture,Tables,10813.43,8558.79
+52,Tables Model 02,Furniture,Tables,3552.6,2576.38
+53,Tables Model 03,Furniture,Tables,12013.87,8337.76
+54,Tables Model 04,Furniture,Tables,5073.4,3898.53
+55,Tables Model 05,Furniture,Tables,14559.68,11925.55
+56,Tables Model 06,Furniture,Tables,3952.56,2410.54
+57,Tables Model 07,Furniture,Tables,13587.85,10276.75
+58,Tables Model 08,Furniture,Tables,5543.33,4245.66
+59,Tables Model 09,Furniture,Tables,17711.1,12493.28
+60,Tables Model 10,Furniture,Tables,4260.6,3547.5
+61,Bookcases Model 01,Furniture,Bookcases,3201.4,2618.68
+62,Bookcases Model 02,Furniture,Bookcases,5080.44,3441.17
+63,Bookcases Model 03,Furniture,Bookcases,13651.99,11134.74
+64,Bookcases Model 04,Furniture,Bookcases,5771.64,3512.39
+65,Bookcases Model 05,Furniture,Bookcases,3305.88,2451.58
+66,Bookcases Model 06,Furniture,Bookcases,11674.18,9671.57
+67,Bookcases Model 07,Furniture,Bookcases,10466.48,7646.17
+68,Bookcases Model 08,Furniture,Bookcases,15371.34,12196.3
+69,Bookcases Model 09,Furniture,Bookcases,9316.07,7209.97
+70,Bookcases Model 10,Furniture,Bookcases,9069.73,5594.25
+71,Paper Model 01,Office Supplies,Paper,355.98,266.44
+72,Paper Model 02,Office Supplies,Paper,496.91,380.06
+73,Paper Model 03,Office Supplies,Paper,119.88,95.0
+74,Paper Model 04,Office Supplies,Paper,296.96,184.33
+75,Paper Model 05,Office Supplies,Paper,262.49,216.28
+76,Paper Model 06,Office Supplies,Paper,332.1,234.71
+77,Paper Model 07,Office Supplies,Paper,54.2,41.59
+78,Paper Model 08,Office Supplies,Paper,493.99,402.41
+79,Paper Model 09,Office Supplies,Paper,148.21,93.42
+80,Paper Model 10,Office Supplies,Paper,262.55,175.61
+81,Binders Model 01,Office Supplies,Binders,489.67,348.98
+82,Binders Model 02,Office Supplies,Binders,615.83,511.57
+83,Binders Model 03,Office Supplies,Binders,343.43,270.21
+84,Binders Model 04,Office Supplies,Binders,580.29,369.18
+85,Binders Model 05,Office Supplies,Binders,626.73,421.97
+86,Binders Model 06,Office Supplies,Binders,481.39,348.78
+87,Binders Model 07,Office Supplies,Binders,562.07,462.3
+88,Binders Model 08,Office Supplies,Binders,737.74,452.36
+89,Binders Model 09,Office Supplies,Binders,103.02,63.37
+90,Binders Model 10,Office Supplies,Binders,716.0,552.51
+91,Storage Model 01,Office Supplies,Storage,1660.09,1157.48
+92,Storage Model 02,Office Supplies,Storage,987.49,740.65
+93,Storage Model 03,Office Supplies,Storage,2406.94,1946.56
+94,Storage Model 04,Office Supplies,Storage,1639.69,1113.46
+95,Storage Model 05,Office Supplies,Storage,2387.27,1866.71
+96,Storage Model 06,Office Supplies,Storage,1333.56,855.64
+97,Storage Model 07,Office Supplies,Storage,2425.98,1526.37
+98,Storage Model 08,Office Supplies,Storage,2398.56,1537.49
+99,Storage Model 09,Office Supplies,Storage,2064.07,1484.56
+100,Storage Model 10,Office Supplies,Storage,2011.81,1434.8
+101,Art Model 01,Office Supplies,Art,789.15,622.4
+102,Art Model 02,Office Supplies,Art,934.63,626.18
+103,Art Model 03,Office Supplies,Art,1611.34,1229.03
+104,Art Model 04,Office Supplies,Art,2034.55,1525.86
+105,Art Model 05,Office Supplies,Art,2193.46,1714.03
+106,Art Model 06,Office Supplies,Art,186.43,118.9
+107,Art Model 07,Office Supplies,Art,2106.67,1571.93
+108,Art Model 08,Office Supplies,Art,2444.51,1617.11
+109,Art Model 09,Office Supplies,Art,1060.29,735.89
+110,Art Model 10,Office Supplies,Art,1962.9,1292.74
